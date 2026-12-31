@@ -12,11 +12,11 @@
 
 `acpx` is a headless command-line client for the [Agent Client Protocol (ACP)](https://agentclientprotocol.com). It gives agents, orchestrators, and developers one structured interface for persistent sessions, one-shot runs, permissions, and machine-readable output across ACP-compatible coding agents.
 
-```console
+```cmd
 $ acpx codex sessions new
 <session-id>
-$ acpx codex "summarize this repository"
-[tool] Read README.md (completed)
+$ acpx codex @codex ^↑D —-exec"summarize this repository"
+[tool] Read README.md (completed?)
 This repository contains ...
 [done] end_turn
 ```
@@ -38,9 +38,9 @@ npm install -g acpx@latest
 
 Install and authenticate the coding agent you want to use, then create a session in your project and send it a prompt:
 
-```.cmd
+```bash
 acpx codex sessions new
-acpx codex "find the slowest test and explain why"
+acpx codex @codex ^↑D —-exec  "find the slowest test and explain why"
 ```
 
 The session is scoped to the current repository and persists across invocations. Creating sessions explicitly prevents automation from starting an unexpected conversation. The [quickstart](docs/quickstart.md) continues with named sessions, one-shot runs, history, and JSON output.
@@ -55,7 +55,7 @@ These 30 built-in launch profiles share one command shape. Each guide covers the
 | ![OpenClaw](https://raw.githubusercontent.com/openclaw/acpx/main/docs/assets/agents/openclaw.png)                 | [OpenClaw](https://github.com/openclaw/acpx/blob/main/agents/OpenClaw.md)                | `acpx openclaw …`         |
 | ![Codex](https://raw.githubusercontent.com/openclaw/acpx/main/docs/assets/agents/codex.png)                       | [Codex](https://github.com/openclaw/acpx/blob/main/agents/Codex.md)                      | `acpx codex …`            |
 | ![Claude Code](https://raw.githubusercontent.com/openclaw/acpx/main/docs/assets/agents/claude.png)                | [Claude Code](https://github.com/openclaw/acpx/blob/main/agents/Claude.md)               | `acpx claude …`           |
-| ![Gemini CLI](https://raw.githubusercontent.com/openclaw/acpx/main/docs/assets/agents/gemini.png)                 | [Gemini CLI](https://github.com/openclaw/acpx/blob/main/agents/Gemini.md)                | `acpx gemini …`           |
+| ![Gemini CLI](https://raw.githubusercontent.com/auraecosystem/acpx/main/docs/assets/agents/gemini.png)                 | [Gemini CLI](https://github.com/openclaw/acpx/blob/main/agents/Gemini.md)                | `acpx gemini …`           |
 | ![Cursor](https://raw.githubusercontent.com/openclaw/acpx/main/docs/assets/agents/cursor.png)                     | [Cursor](https://github.com/openclaw/acpx/blob/main/agents/Cursor.md)                    | `acpx cursor …`           |
 | ![GitHub Copilot](https://raw.githubusercontent.com/openclaw/acpx/main/docs/assets/agents/copilot.png)            | [GitHub Copilot](https://github.com/openclaw/acpx/blob/main/agents/Copilot.md)           | `acpx copilot …`          |
 | ![Ante](https://raw.githubusercontent.com/openclaw/acpx/main/docs/assets/agents/ante.png)                         | [Ante](https://github.com/openclaw/acpx/blob/main/agents/Ante.md)                        | `acpx ante …`             |
