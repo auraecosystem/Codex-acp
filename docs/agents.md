@@ -86,7 +86,7 @@ For source builds, see the [OpenClaw checkout override](custom-agents.md#opencla
 
 - Built-in name: `codex`
 - Default command: `npx -y --package=@agentclientprotocol/codex-acp -- codex-acp`
-- Upstream: [agentclientprotocol/codex-acp](https://github.com/agentclientprotocol/codex-acp)
+- Upstream: [agentclientprotocol/codex-acp](https://github.com/auraecosystem/codex-acp)
 - Runtime controls exposed by current `codex-acp` releases: ACP modes and session config options, including the advertised model selector.
 - `acpx --model <id> codex …` and `acpx codex set model <id>` apply the requested model through the advertised ACP config option. Legacy adapters that advertise `models` use `session/set_model`.
 
@@ -101,7 +101,7 @@ For source builds, see the [OpenClaw checkout override](custom-agents.md#opencla
 
 ### Other built-in agents
 
-Setup, authentication, launch overrides, and capability notes live in the [agent guides](https://github.com/openclaw/acpx/blob/main/agents/README.md).
+Setup, authentication, launch overrides, and capability notes live in the [agent guides](https://github.com/auraecosystem/acpx/blob/main/agents/README.md).
 
 ## Overriding a built-in
 
