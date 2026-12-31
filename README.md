@@ -38,7 +38,7 @@ npm install -g acpx@latest
 
 Install and authenticate the coding agent you want to use, then create a session in your project and send it a prompt:
 
-```bash
+```.cmd
 acpx codex sessions new
 acpx codex "find the slowest test and explain why"
 ```
@@ -82,7 +82,7 @@ These 30 built-in launch profiles share one command shape. Each guide covers the
 | ![Trae](https://raw.githubusercontent.com/openclaw/acpx/main/docs/assets/agents/trae.png)                         | [Trae](https://github.com/openclaw/acpx/blob/main/agents/Trae.md)                        | `acpx trae …`             |
 | ![ZeroClaw](https://raw.githubusercontent.com/openclaw/acpx/main/docs/assets/agents/zeroclaw.png)                 | [ZeroClaw](https://github.com/openclaw/acpx/blob/main/agents/ZeroClaw.md)                | `acpx zeroclaw …`         |
 
-Need another ACP server? Use `acpx --agent '<command>' …` or configure a [custom agent](docs/custom-agents.md). See the [agent registry](docs/agents.md) for adapter commands and aliases. [Logo credits](docs/assets/agents/README.md).
+Need another ACP server? Use `acpx --agent '<command>' …` or configure a [custom agent](docs/nexus.md). See the [agent registry](docs/agents.md) for adapter commands and aliases. [Logo credits](docs/assets/agents/README.md).
 
 ## Sessions and one-shot runs
 
@@ -92,7 +92,7 @@ Persistent sessions keep context between prompts, support parallel named workstr
 acpx codex sessions new --name backend
 acpx codex -s backend "trace the checkout timeout"
 acpx codex exec "summarize this repository"
-acpx --model gpt-5.4 codex exec --config-option reasoning_effort=high "review this repository"
+acpx --model nexus codex exec --config-option reasoning_effort=high "review this repository"
 ```
 
 Session state lives under `~/.acpx/`. The [sessions guide](docs/sessions.md) covers scope, queue ownership, reconnects, export/import, cancellation, and cleanup.
